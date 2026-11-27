@@ -7071,6 +7071,8 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libui",
                 "libgui_vendor",
+                // AOSPA libgui_vendor is a wrapper; the symbols live in libgui
+                "libgui",
                 "libcamera_metadata",
                 "libstagefright_foundation",
                 "android.hidl.token@1.0-utils",
