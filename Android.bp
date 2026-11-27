@@ -8102,6 +8102,8 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libui",
                 "libgui_vendor",
+                // AOSPA libgui_vendor is a wrapper; the symbols live in libgui
+                "libgui",
                 "libyuv",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
