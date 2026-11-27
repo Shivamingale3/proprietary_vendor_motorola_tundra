@@ -6,13 +6,8 @@ soong_namespace {
     imports: [
         "vendor/motorola/sm7325-common",
         "hardware/motorola",
-        "hardware/qcom-caf/common/libqti-perfd-client",
-        "hardware/qcom-caf/sm8350",
-        "hardware/qcom-caf/wlan",
-        "vendor/qcom/opensource/commonsys-intf/display",
-        "vendor/qcom/opensource/commonsys/display",
-        "vendor/qcom/opensource/dataservices",
-        "vendor/qcom/opensource/display",
+        "hardware/qcom/display",
+        "hardware/qcom/wlan/qcwcn",
     ],
 }
 
