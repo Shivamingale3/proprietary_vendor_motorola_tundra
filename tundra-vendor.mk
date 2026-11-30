@@ -3444,4 +3444,5 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     com.android.hotwordenrollment.common.util \
     android.hardware.biometrics.fingerprint@2.1-service-ets \
+    capsense_reset \
     motorola.hardware.camera.desktop@2.0-service
